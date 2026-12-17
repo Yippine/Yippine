@@ -1,47 +1,110 @@
 **English** · [繁體中文](https://github.com/Yippine/Yippine/blob/main/README.zh-TW.md)
 
-# Hi, I'm Yippine
+# I'm Yippine. I'm building an AI brain, and one day the robot around it.
 
-I build AI agent systems that go into production, and **Formula OS**, a way to run hundreds of agent skills on short formulas instead of ever-growing prompts.
+It already runs on **513 skills**. They are held together by short formulas, not ever-growing prompts.
 
-About five years in software, the last three leading AI application delivery in healthcare, finance and government. Based in Taiwan.
+<p align="center">
+  <a href="https://youtu.be/qparPiPFSN0"><img src="assets/overview-en.jpg" width="100%" alt="Watch: 226 to 513 AI Skills, 15% Less to Read (Formula OS overview, 5 min)"></a>
+</p>
+
+<p align="center">
+  <b><a href="https://youtu.be/qparPiPFSN0">Watch the 5-minute overview</a></b> ·
+  <b><a href="https://yippine.github.io/en/fos/00-overview/">Read the article</a></b> ·
+  <b><a href="https://www.youtube.com/@yippine-ai">YouTube channel</a></b>
+</p>
 
 ## Formula OS
 
-The more rules you give an AI agent, the more of them it misses. Formula OS rewrites those rules as compact formulas and names every skill with one grammar, *entity + action*, so the name is the manual.
+The more rules you give an AI agent, the more of them it misses. Formula OS rewrites the rules as compact formulas.
 
-| | Jun 2026 | Dec 2026 |
+| In six months | Jun 2026 | Dec 2026 |
 |---|---|---|
 | Agent skills | 226 | **513** |
-| Skill descriptions the AI reads at start-up (characters) | 25,388 | **21,468 (−15%)** |
+| Characters the AI reads at start-up | 25,388 | **21,468 (−15%)** |
 
-High-risk actions, such as writing a secret into a file or merging without passing tests, are blocked by code before they happen.
+- **The name is the manual.** Every skill is named *entity + action*, so the AI can guess the right one without a lookup table.
+- **One AI runs the others.** On 8 December 2026, a single machine ran 102 AI sessions: 55 conversations and the 47 sub-agents they sent out.
+- **Code has the last word.** Writing a secret into a file, or merging without passing tests, is blocked before it happens.
 
-The source is being cleaned up for release. Until then, the design is written up here: **[How 226 skills became 513 while the AI reads less](https://yippine.github.io/fos/00-overview/)** (in Chinese).
+The source is being cleaned up for release.
 
-## Systems I've built
+## No camera. Just code.
 
-- **Healthcare data exchange platform.** Converts hospital records to FHIR R4, validated against Taiwan's TW Core IG. In production.
-- **Hospital operations system.** Replaced paper and Excel with eight modules covering scheduling, leave and document sign-off, with role-based access.
-- **Multilingual voice ATM.** Cash withdrawal by voice in seven languages, with GPT-4o intent recognition connected live to a physical ATM. Shown at FinTech Taipei 2024.
-- **Multi-agent anti-fraud platform.** Designed the architecture: agents analyse 5,000 pieces of content a day and a person approves the outcome. Splitting the work across agents cut model API cost by about 90%.
-- **Multi-tenant AI customer service.** Used by 100 businesses, in both cloud and on-premises versions.
+Short films with no camera and no footage. Every frame is rendered by code, written with AI.
 
-The code behind these is private. Public projects:
+<p align="center">
+  <a href="https://youtube.com/shorts/18ruYO8jbL0"><img src="assets/short-last-ark.jpg" width="23%" alt="The Last Ark"></a>
+  <a href="https://youtube.com/shorts/qCfKUV27lZ8"><img src="assets/short-whale-moon.jpg" width="23%" alt="The Whale Who Swam to the Moon"></a>
+  <a href="https://youtube.com/shorts/bZlrckeKzX0"><img src="assets/short-one-equation.jpg" width="23%" alt="One Equation"></a>
+  <a href="https://youtube.com/shorts/4Qcc9zxWjaM"><img src="assets/short-cyberpunk-city.jpg" width="23%" alt="Cyberpunk City"></a>
+</p>
 
-| Project | What it is |
-|---|---|
-| [Corp-Insight](https://github.com/Yippine/Corp-Insight) | Search Taiwanese company data and government tenders, with AI analysis. Next.js, TypeScript, MongoDB |
-| [QuizForge-AI](https://github.com/Yippine/QuizForge-AI) | Practice and mock exams for Taiwan's iPAS AI planner certification, with wrong-answer review and Excel question import. Vue, Supabase |
-| [Eagle-Viewer](https://github.com/Yippine/Eagle-Viewer) | Search a personal media library by describing the picture in Chinese, and group photos by person. Runs locally. Python, ONNX Runtime, JavaScript |
+<p align="center"><b><a href="https://www.youtube.com/playlist?list=PLLIrWIOFPsS4">Watch all 27 shorts</a></b></p>
 
-## What I work with
+## Selected projects
 
-- **AI agents:** Claude Code, Agent Skills, MCP, RAG, multi-agent workflows with human approval
-- **Backend and data:** Python, Java, Node.js, MySQL, Oracle
-- **Healthcare:** FHIR R4, TW Core IG
-- **Delivery:** Docker, Linux, Nginx, OWASP ZAP, Trivy, gitleaks
+### [Eagle-Viewer](https://github.com/Yippine/Eagle-Viewer)
+Describe a picture in Chinese and it finds it. It also groups photos by person. Everything runs on your own machine, and the face clustering is written in NumPy, without PyTorch or OpenCV.
 
-## Read more
+### [Corp-Insight](https://github.com/Yippine/Corp-Insight)
+Search Taiwanese company records and government tenders in one place, with AI analysis. I'm the main developer. Next.js, TypeScript, MongoDB. [Demo video](https://youtu.be/EMedbGk9KlI)
 
-Blog: **[yippine.github.io](https://yippine.github.io)**
+### [QuizForge-AI](https://github.com/Yippine/QuizForge-AI)
+Practice and mock exams for Taiwan's iPAS AI planner certification, with wrong-answer review and Excel question import. Vue, Supabase.
+
+Behind closed doors, I've also built healthcare data exchange on FHIR R4, a voice ATM that speaks seven languages, and multi-agent fraud detection.
+
+## Everything public
+
+<details>
+<summary><b>All 35 projects</b></summary>
+
+**AI**
+
+- [Corp-Insight](https://github.com/Yippine/Corp-Insight): Taiwanese company data and government tenders, with AI analysis
+- [Eagle-Viewer](https://github.com/Yippine/Eagle-Viewer): Find pictures by describing them, group photos by person
+- [QuizForge-AI](https://github.com/Yippine/QuizForge-AI): iPAS AI planner practice and mock exams
+- [Auto-Code](https://github.com/Yippine/Auto-Code): MCP server that chains planning, coding and testing for Claude Code
+- [Rapid-Minutes-Export](https://github.com/Yippine/Rapid-Minutes-Export): Whisper transcripts to Word and PDF meeting minutes
+- [AI-OmniPilot](https://github.com/Yippine/AI-OmniPilot): Multi-model chat sidebar prototype
+- [Fairy-Tale-Factory](https://github.com/Yippine/Fairy-Tale-Factory): Team project: a fairy-tale generator built with Django
+- [AWS-Hackathon-TSIB-Dataset](https://github.com/Yippine/AWS-Hackathon-TSIB-Dataset): Fraud-detection notebooks from an AWS hackathon
+- [Gen-Ai-Web-Samples](https://github.com/Yippine/Gen-Ai-Web-Samples): Small generative-AI web demos, including a GPT ATM
+- [OpenCode-Demo](https://github.com/Yippine/OpenCode-Demo): Blogs generated by AI from formula contracts
+- [AI-Dev-Blog](https://github.com/Yippine/AI-Dev-Blog): Full-stack blog built with AI automation
+
+**Tools**
+
+- [Mermaid-Render](https://github.com/Yippine/Mermaid-Render): Interactive Mermaid diagrams with sequence playback
+- [Canvas-Verse](https://github.com/Yippine/Canvas-Verse): Gallery for AI-generated HTML and JSX canvases
+- [MPV-GeomUX](https://github.com/Yippine/MPV-GeomUX): Pan, zoom, rotate and loop controls for the mpv player
+- [Infinite-Space](https://github.com/Yippine/Infinite-Space): Notion-style workspace prototype
+- [Checkinly](https://github.com/Yippine/Checkinly): Attendance dashboard prototype from Excel files
+- [Smart-Sync-Manager](https://github.com/Yippine/Smart-Sync-Manager): Spec for syncing devices over a USB drive
+- [Markdown-Image-Downloader](https://github.com/Yippine/Markdown-Image-Downloader): Download the images in a Markdown file
+- [Taiwan-Finance-Scraper](https://github.com/Yippine/Taiwan-Finance-Scraper): Taiwan finance data scraper
+- [AI-IDE-Profile](https://github.com/Yippine/AI-IDE-Profile): My Cursor and Kiro settings
+
+**Frappe apps**
+
+- [QuizForge-Frappe](https://github.com/Yippine/QuizForge-Frappe): Excel question import, practice and exams for Frappe LMS
+- [Bazi-Yijing](https://github.com/Yippine/Bazi-Yijing): BaZi and I Ching chart generator
+
+**Games and 3D**
+
+- [Sudoku-Scout](https://github.com/Yippine/Sudoku-Scout): Android Sudoku with camera scanning and auto-notes
+- [Cube-Play](https://github.com/Yippine/Cube-Play): 3D Rubik's Cube in the browser
+- [Dot-Hunter](https://github.com/Yippine/Dot-Hunter): Pac-Man-style maze game
+- [Gaming-Setup-Visualizer](https://github.com/Yippine/Gaming-Setup-Visualizer): 3D lighting planner for a gaming desk
+- [EyeCare-Web](https://github.com/Yippine/EyeCare-Web): 20-20-20 eye-break timer and exercises
+- [Arithmetic-Practice](https://github.com/Yippine/Arithmetic-Practice): Arithmetic drills with progress analytics
+
+**Small demos and notes:** [Bolt-Explorer](https://github.com/Yippine/Bolt-Explorer), [GPT5-Demo-Playground](https://github.com/Yippine/GPT5-Demo-Playground), [GenAI-Chat-Starter-LangChain](https://github.com/Yippine/GenAI-Chat-Starter-LangChain), [Nodejs-Demo-Hub](https://github.com/Yippine/Nodejs-Demo-Hub), [Gui-Demo-Collection](https://github.com/Yippine/Gui-Demo-Collection), [Asset-Cards-Engine](https://github.com/Yippine/Asset-Cards-Engine), [Cognitive-Asset-Engine](https://github.com/Yippine/Cognitive-Asset-Engine)
+
+</details>
+
+## Follow the build
+
+- **Blog:** [yippine.github.io](https://yippine.github.io/en/), how Formula OS was built, one pitfall at a time
+- **YouTube:** [The AI Brain](https://www.youtube.com/playlist?list=PLFY1JUjbDtcI), how AI thinks, remembers and acts, about 3 minutes each
