@@ -21,7 +21,7 @@ The source is being cleaned up for release. Until then, the design is written up
 
 ## Systems I've built
 
-- **Healthcare data exchange platform.** Converts a hospital's MySQL records to FHIR R4, validated against Taiwan's TW Core IG. 121 fields mapped. In production.
+- **Healthcare data exchange platform.** Converts hospital records to FHIR R4, validated against Taiwan's TW Core IG. In production.
 - **Hospital operations system.** Replaced paper and Excel with eight modules covering scheduling, leave and document sign-off, with role-based access.
 - **Multilingual voice ATM.** Cash withdrawal by voice in seven languages, with GPT-4o intent recognition connected live to a physical ATM. Shown at FinTech Taipei 2024.
 - **Multi-agent anti-fraud platform.** Designed the architecture: agents analyse 5,000 pieces of content a day and a person approves the outcome. Splitting the work across agents cut model API cost by about 90%.
