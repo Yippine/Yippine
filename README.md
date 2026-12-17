@@ -19,7 +19,7 @@ High-risk actions, such as writing a secret into a file or merging without passi
 
 The source is being cleaned up for release. Until then, the design is written up here: **[How 226 skills became 513 while the AI reads less](https://yippine.github.io/fos/00-overview/)** (in Chinese).
 
-## Things I've shipped
+## Systems I've built
 
 - **Healthcare data exchange platform.** Converts a hospital's MySQL records to FHIR R4, validated against Taiwan's TW Core IG. 121 fields mapped. In production.
 - **Hospital operations system.** Replaced paper and Excel with eight modules covering scheduling, leave and document sign-off, with role-based access.
