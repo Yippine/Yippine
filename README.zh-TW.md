@@ -32,8 +32,8 @@
 | 專案 | 做什麼 |
 |---|---|
 | [Corp-Insight](https://github.com/Yippine/Corp-Insight) | 查台灣企業資料與政府標案，附 AI 分析。Next.js、TypeScript、MongoDB |
-| [QuizForge-AI](https://github.com/Yippine/QuizForge-AI) | 用本機 LLM 從教材自動出題的刷題平台。Vue、Ollama |
-| [Eagle-Viewer](https://github.com/Yippine/Eagle-Viewer) | 在瀏覽器瀏覽、篩選 Eagle 圖庫。JavaScript、Python |
+| [QuizForge-AI](https://github.com/Yippine/QuizForge-AI) | iPAS AI 應用規劃師證照的刷題與模擬考網站，含錯題複習、Excel 匯入題庫。Vue、Supabase |
+| [Eagle-Viewer](https://github.com/Yippine/Eagle-Viewer) | 用中文描述找圖、依人臉分群的個人圖庫瀏覽器，全部在本機執行。Python、ONNX Runtime、JavaScript |
 
 ## 常用技術
 

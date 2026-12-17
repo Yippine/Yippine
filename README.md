@@ -32,8 +32,8 @@ The code behind these is private. Public projects:
 | Project | What it is |
 |---|---|
 | [Corp-Insight](https://github.com/Yippine/Corp-Insight) | Search Taiwanese company data and government tenders, with AI analysis. Next.js, TypeScript, MongoDB |
-| [QuizForge-AI](https://github.com/Yippine/QuizForge-AI) | Quiz practice that generates questions from course material with a local LLM. Vue, Ollama |
-| [Eagle-Viewer](https://github.com/Yippine/Eagle-Viewer) | Browse and filter an Eagle media library in the browser. JavaScript, Python |
+| [QuizForge-AI](https://github.com/Yippine/QuizForge-AI) | Practice and mock exams for Taiwan's iPAS AI planner certification, with wrong-answer review and Excel question import. Vue, Supabase |
+| [Eagle-Viewer](https://github.com/Yippine/Eagle-Viewer) | Search a personal media library by describing the picture in Chinese, and group photos by person. Runs locally. Python, ONNX Runtime, JavaScript |
 
 ## What I work with
 
